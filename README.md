@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0326-power-of-three](https://github.com/THEaanya09/Only-DSA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/THEaanya09/Only-DSA/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/THEaanya09/Only-DSA/tree/master/0509-fibonacci-number) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/THEaanya09/Only-DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0326-power-of-three](https://github.com/THEaanya09/Only-DSA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/THEaanya09/Only-DSA/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/THEaanya09/Only-DSA/tree/master/0509-fibonacci-number) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/THEaanya09/Only-DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Memoization
 |  |
 | ------- |
@@ -29,4 +31,9 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0231-power-of-two](https://github.com/THEaanya09/Only-DSA/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/THEaanya09/Only-DSA/tree/master/0342-power-of-four) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/THEaanya09/Only-DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
+## Simulation
+|  |
+| ------- |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/THEaanya09/Only-DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 <!---LeetCode Topics End-->
