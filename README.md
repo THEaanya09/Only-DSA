@@ -64,15 +64,18 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/THEaanya09/Only-DSA/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/THEaanya09/Only-DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/THEaanya09/Only-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Hash Table
 |  |
 | ------- |
 | [2094-finding-3-digit-even-numbers](https://github.com/THEaanya09/Only-DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [3483-unique-3-digit-even-numbers](https://github.com/THEaanya09/Only-DSA/tree/master/3483-unique-3-digit-even-numbers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/THEaanya09/Only-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
 | ------- |
 | [2094-finding-3-digit-even-numbers](https://github.com/THEaanya09/Only-DSA/tree/master/2094-finding-3-digit-even-numbers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/THEaanya09/Only-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Enumeration
 |  |
 | ------- |
@@ -82,8 +85,13 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0397-integer-replacement](https://github.com/THEaanya09/Only-DSA/tree/master/0397-integer-replacement) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/THEaanya09/Only-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Queue
 |  |
 | ------- |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/THEaanya09/Only-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/THEaanya09/Only-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
