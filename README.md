@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0326-power-of-three](https://github.com/THEaanya09/Only-DSA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/THEaanya09/Only-DSA/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/THEaanya09/Only-DSA/tree/master/0509-fibonacci-number) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/THEaanya09/Only-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/THEaanya09/Only-DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Dynamic Programming
 |  |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0342-power-of-four](https://github.com/THEaanya09/Only-DSA/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/THEaanya09/Only-DSA/tree/master/0509-fibonacci-number) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/THEaanya09/Only-DSA/tree/master/1545-find-kth-bit-in-nth-binary-string) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/THEaanya09/Only-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2094-finding-3-digit-even-numbers](https://github.com/THEaanya09/Only-DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/THEaanya09/Only-DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/THEaanya09/Only-DSA/tree/master/3483-unique-3-digit-even-numbers) |
@@ -44,10 +46,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/THEaanya09/Only-DSA/tree/master/1545-find-kth-bit-in-nth-binary-string) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/THEaanya09/Only-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/THEaanya09/Only-DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Array
 |  |
 | ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/THEaanya09/Only-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/THEaanya09/Only-DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/THEaanya09/Only-DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [3483-unique-3-digit-even-numbers](https://github.com/THEaanya09/Only-DSA/tree/master/3483-unique-3-digit-even-numbers) |
@@ -78,4 +82,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0397-integer-replacement](https://github.com/THEaanya09/Only-DSA/tree/master/0397-integer-replacement) |
+## Queue
+|  |
+| ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/THEaanya09/Only-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 <!---LeetCode Topics End-->
