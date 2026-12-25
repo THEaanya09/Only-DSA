@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2094-finding-3-digit-even-numbers](https://github.com/THEaanya09/Only-DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [2239-find-closest-number-to-zero](https://github.com/THEaanya09/Only-DSA/tree/master/2239-find-closest-number-to-zero) |
 | [3483-unique-3-digit-even-numbers](https://github.com/THEaanya09/Only-DSA/tree/master/3483-unique-3-digit-even-numbers) |
+| [3769-sort-integers-by-binary-reflection](https://github.com/THEaanya09/Only-DSA/tree/master/3769-sort-integers-by-binary-reflection) |
 ## Two Pointers
 |  |
 | ------- |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [2094-finding-3-digit-even-numbers](https://github.com/THEaanya09/Only-DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/THEaanya09/Only-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3769-sort-integers-by-binary-reflection](https://github.com/THEaanya09/Only-DSA/tree/master/3769-sort-integers-by-binary-reflection) |
 ## Enumeration
 |  |
 | ------- |
