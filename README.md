@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Array
 |  |
 | ------- |
+| [1380-lucky-numbers-in-a-matrix](https://github.com/THEaanya09/Only-DSA/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/THEaanya09/Only-DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/THEaanya09/Only-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/THEaanya09/Only-DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -98,4 +99,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/THEaanya09/Only-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Matrix
+|  |
+| ------- |
+| [1380-lucky-numbers-in-a-matrix](https://github.com/THEaanya09/Only-DSA/tree/master/1380-lucky-numbers-in-a-matrix) |
 <!---LeetCode Topics End-->
