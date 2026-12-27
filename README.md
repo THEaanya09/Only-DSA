@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/THEaanya09/Only-DSA/tree/master/1380-lucky-numbers-in-a-matrix) |
+| [1534-count-good-triplets](https://github.com/THEaanya09/Only-DSA/tree/master/1534-count-good-triplets) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/THEaanya09/Only-DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/THEaanya09/Only-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/THEaanya09/Only-DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Enumeration
 |  |
 | ------- |
+| [1534-count-good-triplets](https://github.com/THEaanya09/Only-DSA/tree/master/1534-count-good-triplets) |
 | [2094-finding-3-digit-even-numbers](https://github.com/THEaanya09/Only-DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [2443-sum-of-number-and-its-reverse](https://github.com/THEaanya09/Only-DSA/tree/master/2443-sum-of-number-and-its-reverse) |
 | [3483-unique-3-digit-even-numbers](https://github.com/THEaanya09/Only-DSA/tree/master/3483-unique-3-digit-even-numbers) |
