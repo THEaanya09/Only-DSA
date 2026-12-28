@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0509-fibonacci-number](https://github.com/THEaanya09/Only-DSA/tree/master/0509-fibonacci-number) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/THEaanya09/Only-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2443-sum-of-number-and-its-reverse](https://github.com/THEaanya09/Only-DSA/tree/master/2443-sum-of-number-and-its-reverse) |
+| [2566-maximum-difference-by-remapping-a-digit](https://github.com/THEaanya09/Only-DSA/tree/master/2566-maximum-difference-by-remapping-a-digit) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/THEaanya09/Only-DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Dynamic Programming
 |  |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0397-integer-replacement](https://github.com/THEaanya09/Only-DSA/tree/master/0397-integer-replacement) |
+| [2566-maximum-difference-by-remapping-a-digit](https://github.com/THEaanya09/Only-DSA/tree/master/2566-maximum-difference-by-remapping-a-digit) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/THEaanya09/Only-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Queue
 |  |
