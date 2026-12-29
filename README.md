@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Array
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/THEaanya09/Only-DSA/tree/master/0238-product-of-array-except-self) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/THEaanya09/Only-DSA/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1534-count-good-triplets](https://github.com/THEaanya09/Only-DSA/tree/master/1534-count-good-triplets) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/THEaanya09/Only-DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -114,4 +115,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/THEaanya09/Only-DSA/tree/master/1380-lucky-numbers-in-a-matrix) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/THEaanya09/Only-DSA/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
