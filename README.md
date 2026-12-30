@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/THEaanya09/Only-DSA/tree/master/0238-product-of-array-except-self) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/THEaanya09/Only-DSA/tree/master/1380-lucky-numbers-in-a-matrix) |
+| [1471-the-k-strongest-values-in-an-array](https://github.com/THEaanya09/Only-DSA/tree/master/1471-the-k-strongest-values-in-an-array) |
 | [1534-count-good-triplets](https://github.com/THEaanya09/Only-DSA/tree/master/1534-count-good-triplets) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/THEaanya09/Only-DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/THEaanya09/Only-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Two Pointers
 |  |
 | ------- |
+| [1471-the-k-strongest-values-in-an-array](https://github.com/THEaanya09/Only-DSA/tree/master/1471-the-k-strongest-values-in-an-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/THEaanya09/Only-DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String
 |  |
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Sorting
 |  |
 | ------- |
+| [1471-the-k-strongest-values-in-an-array](https://github.com/THEaanya09/Only-DSA/tree/master/1471-the-k-strongest-values-in-an-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/THEaanya09/Only-DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/THEaanya09/Only-DSA/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/THEaanya09/Only-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
